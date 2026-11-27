@@ -1,0 +1,4 @@
+[bundle]
+version = 1
+core_policy_revision = 1
+source_commit = "c0e7174d1a010140377ba146cf537dd408b76955"
